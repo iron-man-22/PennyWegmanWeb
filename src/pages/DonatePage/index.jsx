@@ -305,7 +305,9 @@ const DonatePage = () => {
                     </aside>
 
                 </div>
-                <footer className="bg-slate-800/50 border-t border-slate-700/50 py-8 mt-12">
+                
+            </main>
+            <footer className="bg-slate-800/50 border-t border-slate-700/50 py-8 mt-12">
                     <div className="max-w-7xl mx-auto px-4 text-center space-y-4">
                         <p className="text-slate-400">Paid for by Friends of Penny Wegman</p>
                         <p className="text-xs text-slate-500">
@@ -324,7 +326,6 @@ const DonatePage = () => {
                         </p>
                     </div>
                 </footer>
-            </main>
         </div>
     );
 };

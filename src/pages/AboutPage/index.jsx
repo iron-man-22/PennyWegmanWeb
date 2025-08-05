@@ -87,7 +87,7 @@ const AboutPage = () => {
               <div className="flex flex-col md:flex-row gap-8">
                 <div className="md:w-1/3">
                   <div className="w-full h-80 bg-gradient-to-br from-purple-600/20 to-indigo-600/20 rounded-xl flex items-center justify-center border-2 border-purple-500/30">
-                    <span className="text-6xl font-bold text-purple-400"><img src="../../../public/image4.jpg" alt="" /></span>
+                    <span className="text-6xl font-bold text-purple-400"><img src="../../../public/image4.jpg" alt="PW" /></span>
                   </div>
                 </div>
 
@@ -283,7 +283,9 @@ const AboutPage = () => {
             </div> */}
           </aside>
         </div>
-        <footer className="bg-slate-800/50 border-t border-slate-700/50 py-8 mt-12">
+        
+      </main>
+      <footer className="bg-slate-800/50 border-t border-slate-700/50 py-8 mt-12">
           <div className="max-w-7xl mx-auto px-4 text-center space-y-4">
             <p className="text-slate-400">Paid for by Friends of Penny Wegman</p>
             <p className="text-xs text-slate-500">
@@ -302,7 +304,6 @@ const AboutPage = () => {
             </p>
           </div>
         </footer>
-      </main>
     </div>
   );
 };
