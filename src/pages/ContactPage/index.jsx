@@ -272,7 +272,7 @@ const ContactPage = () => {
               </div>
 
               {/* Candidate Photo */}
-              <div className="bg-slate-800/50 border border-slate-700/50 rounded-xl p-6 text-center">
+{/*               <div className="bg-slate-800/50 border border-slate-700/50 rounded-xl p-6 text-center">
                 <div className="w-48 h-48 mx-auto mb-4 bg-gradient-to-br from-purple-600/20 to-indigo-600/20 rounded-xl flex items-center justify-center border-2 border-purple-500/30">
                   <span className="text-4xl font-bold text-purple-400"><img src="../../../public/image4.jpg" alt="" /></span>
                 </div>
@@ -280,7 +280,7 @@ const ContactPage = () => {
                   Penny Wegman<br />
                   <span className="text-purple-400">Candidate for Kane County Treasurer</span>
                 </p>
-              </div>
+              </div> */}
 
               {/* Social Media */}
               <div className="bg-slate-800/50 border border-slate-700/50 rounded-xl p-6">

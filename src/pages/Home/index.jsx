@@ -166,7 +166,7 @@ const HomePage = () => {
             {/* Candidate Photo */}
             <div className="bg-slate-800/50 border border-slate-700/50 rounded-xl p-6 text-center">
               <div className="w-48 h-48 mx-auto mb-4 bg-gradient-to-br from-purple-600/20 to-indigo-600/20 rounded-xl flex items-center justify-center border-2 border-purple-500/30">
-                <span className="text-4xl font-bold text-purple-400"><img src="../../../public/image4.jpg" alt="PW" /></span>
+                <span className="text-4xl font-bold text-purple-400"><img src="./image4.jpg" alt="PW" /></span>
               </div>
               <p className="font-medium">
                 Penny Wegman<br />
